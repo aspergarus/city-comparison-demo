@@ -1,6 +1,6 @@
 # How to use it
 
-* Open in browser https://aspergarus.github.com/city-comparison-demo
+* Open in browser https://aspergarus.github.io/city-comparison-demo
 * Enter your starting city
 * Enter city which you want to compare. Its polygon appear nearby.
 * Repeat entering new cities. All new polygon appears nearby.
