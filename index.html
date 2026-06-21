@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <title>Compare city</title>
+
+  <style>
+    body,
+    html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+    }
+
+    #toolbar {
+      padding: 8px;
+    }
+
+    #map {
+      height: calc(100vh - 40px);
+      /* fills the rest of the screen */
+      width: 100%;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="toolbar">
+    <input id="city" placeholder="Kyiv">
+    <button id="add">Add city</button>
+  </div>
+
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/w8r/Leaflet.Path.Drag@master/dist/L.Path.Drag.min.js"></script>
+  
+  <script type="module" src="/script.js" defer></script>
+</body>
+
+</html>
